@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# macOS files
+.DS_Store
+
+# Kaggle datasets
+data/
+train.csv
+test.csv
+gender_submission.csv
